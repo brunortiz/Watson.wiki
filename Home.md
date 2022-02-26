@@ -9,8 +9,7 @@ Welcome to the Watson wiki!
 * Leite
 * Pessego
 
-
-![Lindo](https://github.com/brunortiz/Watson#:~:text=13%20months%20ago-,boy.jpg,-Add%20files%20via)
+![](https://github.com/brunortiz/Watson/blob/main/boy.jpg?raw=true)
 
 [Imagem Bonita](https://github.com/brunortiz/Watson#:~:text=13%20months%20ago-,boy.jpg,-Add%20files%20via)
 
